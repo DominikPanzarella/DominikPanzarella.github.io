@@ -50,6 +50,7 @@ nav a{text-decoration:none;color:var(--ink-2)} nav a:hover{color:var(--ink)}
 .lede{color:var(--ink-2);max-width:470px;margin:18px 0 0}
 .links{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;font-size:14px;align-items:center}
 .btn{background:var(--ink);color:var(--bg);text-decoration:none;padding:10px 16px;border-radius:4px;font-weight:500}
+.textlinks{display:flex;gap:18px;white-space:nowrap}
 .links a:not(.btn){text-decoration:none;border-bottom:1px solid var(--line)}
 .links a:not(.btn):hover{border-color:var(--ink)}
 
@@ -58,7 +59,8 @@ nav a{text-decoration:none;color:var(--ink-2)} nav a:hover{color:var(--ink)}
 .deal{background:none;border:1px solid var(--line);color:var(--ink);border-radius:4px;padding:5px 10px;font:500 12px var(--mono);cursor:pointer}
 .deal:hover{border-color:var(--ink)}
 canvas{display:block;width:100%;height:300px;margin-top:8px}
-.table-foot{margin-top:6px}
+.table-foot{margin-top:6px;flex-wrap:wrap;row-gap:4px}
+.table-foot span{white-space:nowrap}
 
 .pillars{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding-bottom:40px}
 .pillar{display:block;text-decoration:none;border:1px solid var(--line);border-radius:10px;padding:20px 22px;background:var(--surface);transition:border-color .2s}
@@ -157,10 +159,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <p class="lede">I'm passionate about finance and agentic AI. So far I've worked on systematic trading and on machine learning for hedging and asset pricing, and my master's thesis is on agentic systems for asset management. I'm applying to PhD programmes for Fall 2027 and looking for quant research internships.</p>
       <div class="links">
         <a class="btn" href="#quant">See the work ↓</a>
-        <a href="https://github.com/DominikPanzarella">GitHub ↗</a>
-        <a href="https://www.linkedin.com/in/dominik-panzarella-a8412817a">LinkedIn ↗</a>
-        <a href="cv.pdf" target="_blank" rel="noopener">CV ↗</a>
-        <a href="mailto:dominik.panzarella@gmail.com">Email</a>
+        <span class="textlinks">
+          <a href="https://github.com/DominikPanzarella">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/dominik-panzarella-a8412817a">LinkedIn ↗</a>
+          <a href="cv.pdf" target="_blank" rel="noopener">CV ↗</a>
+          <a href="mailto:dominik.panzarella@gmail.com">Email</a>
+        </span>
       </div>
     </div>
     <div class="table" aria-label="Simulated price paths">
@@ -170,7 +174,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       </div>
       <canvas id="paths" aria-hidden="true"></canvas>
       <div class="table-foot">
-        <span class="mono">GBM · vol 20% · 252 days</span>
+        <span class="mono">GBM · vol 20% · 1y</span>
         <span class="mono"><span class="green"><i class="sw"></i>median</span> &nbsp;<span class="red"><i class="sw"></i>bad beat</span></span>
       </div>
     </div>
